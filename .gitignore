@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 项目特定
+# 不要上传题目数据（太大）
+problems/
+
+# 不要上传敏感配置
+# config.py 包含 API Key，需要用户自己配置
+core/config.py
+
+# 保留模板配置
+!core/config.example.py
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 竞赛编程工具缓存
+.cph/
